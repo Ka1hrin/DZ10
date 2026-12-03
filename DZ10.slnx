@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Laba_11/">
+    <Project Path="BuildFactory/BuildFactory.csproj" Id="c1ba78ff-c924-40a3-8b6e-6ff351c9d65a" />
+    <Project Path="Classes_Task2/Classes_Laba11.csproj" Id="c7301ef2-2928-4360-8c72-321c30913f8f" />
+    <Project Path="DZ10/Laba11.csproj" />
+  </Folder>
+  <Project Path="DZ_10/DZ_10.csproj" Id="846eac88-63c5-4c49-9f35-8b42fb054362" />
+  <Project Path="Laba12/Laba12.csproj" />
+</Solution>
